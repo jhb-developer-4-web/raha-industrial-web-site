@@ -1,0 +1,942 @@
+{
+ "range-gowns": {
+  "path": "/assets/products/range/gowns.1868e220",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-packs": {
+  "path": "/assets/products/range/packs.cfa94958",
+  "width": 2002,
+  "height": 1024,
+  "widths": [
+   640,
+   1000,
+   2002
+  ]
+ },
+ "range-specialty": {
+  "path": "/assets/products/range/specialty.89498ea1",
+  "width": 2002,
+  "height": 1024,
+  "widths": [
+   640,
+   1000,
+   2002
+  ]
+ },
+ "range-wound": {
+  "path": "/assets/products/range/wound.0b864119",
+  "width": 1752,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1752
+  ]
+ },
+ "range-hygiene": {
+  "path": "/assets/products/range/hygiene.c58e4baa",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-maternity": {
+  "path": "/assets/products/range/maternity.9b98e90d",
+  "width": 1754,
+  "height": 896,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-orthopedic": {
+  "path": "/assets/products/range/orthopedic.881e5529",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-cabg": {
+  "path": "/assets/products/range/cabg.1770199d",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-knee": {
+  "path": "/assets/products/range/knee.c87f5546",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-lscs": {
+  "path": "/assets/products/range/lscs.4aeea2e6",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-laparoscopy": {
+  "path": "/assets/products/range/laparoscopy.3976478c",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-ophthalmic": {
+  "path": "/assets/products/range/ophthalmic.6a9dcc97",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-dialysis": {
+  "path": "/assets/products/range/dialysis.5fa3671d",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "range-xxxlpad": {
+  "path": "/assets/products/range/xxxlpad.f69a3b4c",
+  "width": 1754,
+  "height": 897,
+  "widths": [
+   640,
+   1000,
+   1754
+  ]
+ },
+ "legacy-building": {
+  "path": "/assets/brand/legacy-building.1ac8ba7b",
+  "width": 1556,
+  "height": 1104,
+  "widths": [
+   480,
+   800,
+   1556
+  ]
+ },
+ "legacy-worker": {
+  "path": "/assets/brand/legacy-worker.4341582f",
+  "width": 824,
+  "height": 556,
+  "widths": [
+   480,
+   824
+  ]
+ },
+ "legacy-fabric": {
+  "path": "/assets/brand/legacy-fabric.4845e98d",
+  "width": 804,
+  "height": 544,
+  "widths": [
+   480,
+   804
+  ]
+ },
+ "about-surgical": {
+  "path": "/assets/brand/about-surgical.1a5d173f",
+  "width": 1448,
+  "height": 1086,
+  "widths": [
+   480,
+   800,
+   1448
+  ]
+ },
+ "about-hygiene": {
+  "path": "/assets/brand/about-hygiene.73400f19",
+  "width": 1104,
+  "height": 897,
+  "widths": [
+   480,
+   800,
+   1104
+  ]
+ },
+ "about-maternity": {
+  "path": "/assets/brand/about-maternity.506f5f51",
+  "width": 1024,
+  "height": 896,
+  "widths": [
+   480,
+   800,
+   1024
+  ]
+ },
+ "about-theatre": {
+  "path": "/assets/brand/about-theatre.f980b43f",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1536
+  ]
+ },
+ "about-worker": {
+  "path": "/assets/brand/about-worker.c519241f",
+  "width": 630,
+  "height": 476,
+  "widths": [
+   320,
+   630
+  ]
+ },
+ "about-fabric": {
+  "path": "/assets/brand/about-fabric.f2b08ad3",
+  "width": 610,
+  "height": 472,
+  "widths": [
+   320,
+   610
+  ]
+ },
+ "p-disposable-surgical-gown": {
+  "path": "/assets/products/photo/disposable-surgical-gown.8d326ba3",
+  "width": 1093,
+  "height": 1439,
+  "widths": [
+   480,
+   800,
+   1093
+  ]
+ },
+ "p-reinforced-surgical-gown": {
+  "path": "/assets/products/photo/reinforced-surgical-gown.52ee7565",
+  "width": 1312,
+  "height": 1199,
+  "widths": [
+   480,
+   800,
+   1312
+  ]
+ },
+ "p-disposable-patient-gown": {
+  "path": "/assets/products/photo/disposable-patient-gown.3662b0ff",
+  "width": 1312,
+  "height": 1199,
+  "widths": [
+   480,
+   800,
+   1312
+  ]
+ },
+ "p-disposable-scrub-suit": {
+  "path": "/assets/products/photo/disposable-scrub-suit.93334c20",
+  "width": 1161,
+  "height": 1355,
+  "widths": [
+   480,
+   800,
+   1161
+  ]
+ },
+ "p-general-surgical-pack": {
+  "path": "/assets/products/photo/general-surgical-pack.1a5d173f",
+  "width": 1448,
+  "height": 1086,
+  "widths": [
+   480,
+   800,
+   1200,
+   1448
+  ]
+ },
+ "p-cardiovascular-drape-pack": {
+  "path": "/assets/products/photo/cardiovascular-drape-pack.f980b43f",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-radial-femoral-angio-pack": {
+  "path": "/assets/products/photo/radial-femoral-angio-pack.3e950c31",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-orthopedic-general-pack": {
+  "path": "/assets/products/photo/orthopedic-general-pack.f93504ef",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-total-knee-replacement-pack": {
+  "path": "/assets/products/photo/total-knee-replacement-pack.7d6c3bd4",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-total-hip-replacement-pack": {
+  "path": "/assets/products/photo/total-hip-replacement-pack.579dbb83",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-labour-pack": {
+  "path": "/assets/products/photo/labour-pack.b018198d",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-lscs-pack": {
+  "path": "/assets/products/photo/lscs-pack.bc292eba",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-laparoscopy-pack": {
+  "path": "/assets/products/photo/laparoscopy-pack.ce460dad",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-turp-drape-pack": {
+  "path": "/assets/products/photo/turp-drape-pack.5e2a3403",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-craniotomy-neuro-pack": {
+  "path": "/assets/products/photo/craniotomy-neuro-pack.982fd232",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-ophthalmic-drape": {
+  "path": "/assets/products/photo/ophthalmic-drape.7c3308b9",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-dialysis-kit": {
+  "path": "/assets/products/photo/dialysis-kit.694589bd",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-xxxl-bikini-maternity-pad": {
+  "path": "/assets/products/photo/xxxl-bikini-maternity-pad.f75e1763",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-xxxl-sticky-maternity-pad": {
+  "path": "/assets/products/photo/xxxl-sticky-maternity-pad.4f78e9ec",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-xxl-bikini-napkin": {
+  "path": "/assets/products/photo/xxl-bikini-napkin.da5af178",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "p-xxl-belted-maternity-pad": {
+  "path": "/assets/products/photo/xxl-belted-maternity-pad.37474775",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "cat-specialty": {
+  "path": "/assets/products/photo/cat-specialty.c103079b",
+  "width": 791,
+  "height": 630,
+  "widths": [
+   480,
+   791
+  ]
+ },
+ "cat-wound": {
+  "path": "/assets/products/photo/cat-wound.8415d007",
+  "width": 992,
+  "height": 897,
+  "widths": [
+   480,
+   800,
+   992
+  ]
+ },
+ "cat-hygiene": {
+  "path": "/assets/products/photo/cat-hygiene.73400f19",
+  "width": 1104,
+  "height": 897,
+  "widths": [
+   480,
+   800,
+   1104
+  ]
+ },
+ "cat-maternity": {
+  "path": "/assets/products/photo/cat-maternity.506f5f51",
+  "width": 1024,
+  "height": 896,
+  "widths": [
+   480,
+   800,
+   1024
+  ]
+ },
+ "p-dressing-kit": {
+  "path": "/assets/products/photo/dressing-kit.ea370499",
+  "width": 1536,
+  "height": 1152,
+  "widths": [
+   480,
+   800,
+   1200,
+   1536
+  ]
+ },
+ "contact-hero": {
+  "path": "/assets/brand/contact-hero.5a66646f",
+  "width": 2222,
+  "height": 1504,
+  "widths": [
+   800,
+   1200,
+   1600,
+   2222
+  ]
+ },
+ "contact-building": {
+  "path": "/assets/brand/contact-building.5890c928",
+  "width": 1622,
+  "height": 766,
+  "widths": [
+   640,
+   1000,
+   1622
+  ]
+ },
+ "hero-podium": {
+  "path": "/assets/brand/hero-podium.da23f5da",
+  "width": 1562,
+  "height": 1107,
+  "widths": [
+   640,
+   1000,
+   1562
+  ]
+ },
+ "why-manufacturing": {
+  "path": "/assets/brand/why-choose-manufacturing.15ba9999",
+  "width": 1380,
+  "height": 1404,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ]
+ },
+ "brand/logo": {
+  "path": "/assets/brand/womens-life-care-logo.00fcc894",
+  "width": 1084,
+  "height": 454,
+  "widths": [
+   200,
+   400,
+   1084
+  ]
+ },
+ "gown-surgical": {
+  "path": "/assets/products/surgical-gowns/disposable-surgical-gown.e6ab0553",
+  "width": 1444,
+  "height": 2400,
+  "widths": [
+   240,
+   640,
+   1200,
+   1444
+  ]
+ },
+ "gown-reinforced": {
+  "path": "/assets/products/surgical-gowns/reinforced-surgical-gown.bb18a892",
+  "width": 1564,
+  "height": 1176,
+  "widths": [
+   240,
+   640,
+   1200,
+   1564
+  ]
+ },
+ "gown-patient": {
+  "path": "/assets/products/surgical-gowns/disposable-patient-gown.2fcd752c",
+  "width": 1618,
+  "height": 2400,
+  "widths": [
+   240,
+   640,
+   1200,
+   1618
+  ]
+ },
+ "scrub-suit": {
+  "path": "/assets/products/surgical-gowns/disposable-scrub-suit.4b41a300",
+  "width": 1558,
+  "height": 2400,
+  "widths": [
+   240,
+   640,
+   1200,
+   1558
+  ]
+ },
+ "pack-general": {
+  "path": "/assets/products/surgical-packs/general-surgical-pack.a3e2720d",
+  "width": 2400,
+  "height": 2058,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "cardio-cabg": {
+  "path": "/assets/products/surgical-packs/cardiovascular-cabg-drape.da1dce72",
+  "width": 2400,
+  "height": 1951,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "cath-angio": {
+  "path": "/assets/products/surgical-packs/radial-femoral-angiography-drape.8c4597e9",
+  "width": 2400,
+  "height": 2090,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "ortho-general": {
+  "path": "/assets/products/orthopedic/orthopedic-general-drape.f71e4cbf",
+  "width": 2400,
+  "height": 1027,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "ortho-tkr": {
+  "path": "/assets/products/orthopedic/total-knee-replacement-drape.b9d6a998",
+  "width": 2400,
+  "height": 1902,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "ortho-thr": {
+  "path": "/assets/products/orthopedic/total-hip-replacement-drape.522b8924",
+  "width": 2400,
+  "height": 1954,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "labour-mat": {
+  "path": "/assets/products/specialty-packs/labour-delivery-mat.3e7bce38",
+  "width": 1783,
+  "height": 2400,
+  "widths": [
+   240,
+   640,
+   1200,
+   1783
+  ]
+ },
+ "lscs": {
+  "path": "/assets/products/specialty-packs/lscs-caesarean-drape.c349c0d7",
+  "width": 2400,
+  "height": 1772,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "laparoscopy": {
+  "path": "/assets/products/specialty-packs/laparoscopy-drape.34489d77",
+  "width": 2400,
+  "height": 2235,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "turp": {
+  "path": "/assets/products/specialty-packs/turp-drape.40b2aa94",
+  "width": 2400,
+  "height": 2034,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "craniotomy": {
+  "path": "/assets/products/specialty-packs/craniotomy-drape.5457e474",
+  "width": 2363,
+  "height": 2400,
+  "widths": [
+   240,
+   640,
+   1200,
+   2363
+  ]
+ },
+ "ophthalmic": {
+  "path": "/assets/products/specialty-packs/ophthalmic-drape.592b43d5",
+  "width": 2400,
+  "height": 2018,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "ent": {
+  "path": "/assets/products/specialty-packs/ent-split-drape.4e1b5612",
+  "width": 2400,
+  "height": 2097,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "cystoscopy": {
+  "path": "/assets/products/specialty-packs/cystoscopy-drape.d5633399",
+  "width": 2400,
+  "height": 2112,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "dressing-kit": {
+  "path": "/assets/products/wound-care/dressing-kit.6004ef4e",
+  "width": 2400,
+  "height": 1451,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "dialysis-kit": {
+  "path": "/assets/products/wound-care/dialysis-kit.c1504099",
+  "width": 2382,
+  "height": 1440,
+  "widths": [
+   240,
+   640,
+   1200,
+   2382
+  ]
+ },
+ "napkin-290-pack": {
+  "path": "/assets/products/personal-hygiene/sanitary-napkin-290mm-pack.e1daf7c5",
+  "width": 1736,
+  "height": 1544,
+  "widths": [
+   240,
+   640,
+   1200,
+   1736
+  ]
+ },
+ "napkin-260-pack": {
+  "path": "/assets/products/personal-hygiene/sanitary-napkin-260mm-pack.a0c28628",
+  "width": 1704,
+  "height": 1488,
+  "widths": [
+   240,
+   640,
+   1200,
+   1704
+  ]
+ },
+ "liner-155-pack": {
+  "path": "/assets/products/personal-hygiene/anion-panty-liner-155mm-pack.e9daf3d3",
+  "width": 1720,
+  "height": 1520,
+  "widths": [
+   240,
+   640,
+   1200,
+   1720
+  ]
+ },
+ "bikini-xxxl-pad": {
+  "path": "/assets/products/maternity-care/maternity-bikini-pad-xxxl.f05479f0",
+  "width": 2400,
+  "height": 1311,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "sticky-xxxl-pad": {
+  "path": "/assets/products/maternity-care/maternity-sticky-pad-xxxl.139aba59",
+  "width": 2400,
+  "height": 1255,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "bikini-xxl-pad": {
+  "path": "/assets/products/maternity-care/maternity-bikini-napkin-xxl.87c8bb62",
+  "width": 2112,
+  "height": 1080,
+  "widths": [
+   240,
+   640,
+   1200,
+   2112
+  ]
+ },
+ "belted-xl-pack": {
+  "path": "/assets/products/maternity-care/maternity-belted-pad-xl-pack.770d3392",
+  "width": 2272,
+  "height": 1196,
+  "widths": [
+   240,
+   640,
+   1200,
+   2272
+  ]
+ },
+ "belted-xxl-pad": {
+  "path": "/assets/products/maternity-care/maternity-belted-pad-xxl.23cbda49",
+  "width": 2400,
+  "height": 883,
+  "widths": [
+   240,
+   640,
+   1200,
+   2400
+  ]
+ },
+ "cutout/gown-surgical": {
+  "path": "/assets/products/surgical-gowns/disposable-surgical-gown-cutout.34b7a836",
+  "width": 1387,
+  "height": 2368,
+  "widths": [
+   240,
+   480,
+   960,
+   1387
+  ]
+ },
+ "cutout/pack-general": {
+  "path": "/assets/products/surgical-packs/general-surgical-pack-cutout.71e026ec",
+  "width": 2400,
+  "height": 2052,
+  "widths": [
+   240,
+   480,
+   960,
+   2400
+  ]
+ },
+ "cutout/belted-xl-pack": {
+  "path": "/assets/products/maternity-care/maternity-belted-pad-xl-pack-cutout.e115210f",
+  "width": 2272,
+  "height": 1113,
+  "widths": [
+   240,
+   480,
+   960,
+   2272
+  ]
+ },
+ "cutout/sticky-xxxl-pad": {
+  "path": "/assets/products/maternity-care/maternity-sticky-pad-xxxl-cutout.3455302a",
+  "width": 2369,
+  "height": 1097,
+  "widths": [
+   240,
+   480,
+   960,
+   2369
+  ]
+ },
+ "cutout/napkin-260-pack": {
+  "path": "/assets/products/personal-hygiene/sanitary-napkin-260mm-pack-cutout.85485b7b",
+  "width": 1566,
+  "height": 1377,
+  "widths": [
+   240,
+   480,
+   960,
+   1566
+  ]
+ },
+ "cutout/napkin-290-pack": {
+  "path": "/assets/products/personal-hygiene/sanitary-napkin-290mm-pack-cutout.e2afd2f2",
+  "width": 1622,
+  "height": 1445,
+  "widths": [
+   240,
+   480,
+   960,
+   1622
+  ]
+ },
+ "cutout/liner-155-pack": {
+  "path": "/assets/products/personal-hygiene/anion-panty-liner-155mm-pack-cutout.f9f53448",
+  "width": 1618,
+  "height": 1409,
+  "widths": [
+   240,
+   480,
+   960,
+   1618
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+/*
+ * Tailwind for the components listed below, and nothing else: no preflight (the site has its own base styles), values
+ * inlined so no theme variables can collide with the site's tokens, classes generated only from these files.
+ */
+@import "tailwindcss/theme.css" theme(inline reference);
+@import "tailwindcss/utilities.css" source(none);
+@source "./RangeShowcase.tsx";
+@source "./ManufacturingStory.tsx";
+@source "../app/about/page.tsx";
+@source "./ProductCard.tsx";
+@source "./ProductGallery.tsx";
+@source "../app/products/**/*.tsx";
+@source "../app/quality/page.tsx";
+@source "../app/contact/page.tsx";

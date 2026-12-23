@@ -1,0 +1,4 @@
+/* About page: the gently floating packs. Everything else is Tailwind in page.tsx. */
+.about-rise { animation: fade-up 0.9s var(--ease) calc(var(--n, 0) * 140ms) both; }
+.about-float { animation: about-float 7s ease-in-out calc(var(--n, 0) * -2.3s) infinite alternate; }
+@keyframes about-float { from { translate: 0 5px; } to { translate: 0 -7px; } }
